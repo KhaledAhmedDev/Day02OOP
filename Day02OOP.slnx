@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AccessModifiers/AccessModifiers.csproj" />
+  <Project Path="Demo02OOP/Demo02OOP.csproj" />
+</Solution>
