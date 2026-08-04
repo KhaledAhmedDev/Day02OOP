@@ -100,7 +100,40 @@ namespace Demo02OOP
             #endregion
 
 
+            #region Indexer
 
+            //int[] nums = { 1, 2, 3 };
+            //Console.WriteLine(nums[0]);
+            //nums[0] = 10;
+            //Console.WriteLine(nums[0]);
+
+            //NoteBook nb01 = new NoteBook(3);
+
+            //nb01.AddNewPerson(0, "Khaled", 012345);
+            //nb01.AddNewPerson(1, "Amr", 33333);
+            //nb01.AddNewPerson(2, "Ziad", 44444);
+
+            //Console.WriteLine(nb01.GetNumber("Amr"));
+            //nb01.SetNumber("Amr", 77777);
+            //Console.WriteLine(nb01.GetNumber("Amr"));
+
+            //Console.WriteLine(nb01["Amr"]);
+            //nb01["Amr"] = 88888;
+            //Console.WriteLine(nb01["Amr"]);
+
+
+            //string name = "Khaled";
+
+            //Console.WriteLine(name[0]);
+
+
+            //for (int i = 0; i < nb01.Size; i++)
+            //{
+            //    Console.WriteLine(nb01[i]);  
+            //}
+
+
+            #endregion
 
 
         }
